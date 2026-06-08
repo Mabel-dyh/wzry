@@ -1,0 +1,11 @@
+### Build output ###
+out/
+
+### IntelliJ IDEA ###
+.idea/workspace.xml
+
+### OS ###
+.DS_Store
+
+### Local secrets (optional override) ###
+db.local.properties
